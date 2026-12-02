@@ -9,12 +9,20 @@ pub fn read_input(day: i32) -> String {
     fs::read_to_string(path).unwrap()
 }
 
-pub fn get_lines(day: i32) -> Vec<String> {
+fn split_input(day: i32, separator: &str) -> Vec<String> {
     read_input(day)
-        .split('\n')
+        .split(separator)
         .filter(|s| s.len() > 0)
         .map(|s| String::from(s))
         .collect()
+}
+
+pub fn get_lines(day: i32) -> Vec<String> {
+    split_input(day, "\n")
+}
+
+pub fn get_chars(day: i32) -> Vec<String> {
+    split_input(day, "")
 }
 
 pub fn parse_int(input: &str) -> i32 {
