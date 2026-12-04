@@ -3,6 +3,7 @@ use std::env;
 
 mod day_01;
 mod day_02;
+mod day_03;
 mod utils;
 
 fn main() {
@@ -14,6 +15,7 @@ fn main() {
     match day {
         1 => day_01::solve(),
         2 => day_02::solve(),
+        3 => day_03::solve(),
         _ => panic!("invalid day {day}"),
     }
 }
