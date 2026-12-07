@@ -2,6 +2,7 @@
     "[javascript]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
     },
+    "editor.formatOnSave": true,
     // "workbench.colorCustomizations": {
     //     "activityBar.background": "#160B98",
     //     "titleBar.activeBackground": "#1F10D4",
