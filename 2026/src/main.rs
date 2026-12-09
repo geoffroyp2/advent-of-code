@@ -8,6 +8,7 @@ mod day_04;
 mod day_05;
 mod day_06;
 mod day_07;
+mod day_08;
 mod utils;
 
 fn main() {
@@ -24,6 +25,7 @@ fn main() {
         5 => day_05::solve(),
         6 => day_06::solve(),
         7 => day_07::solve(),
+        8 => day_08::solve(),
         _ => panic!("invalid day {day}"),
     }
 }
